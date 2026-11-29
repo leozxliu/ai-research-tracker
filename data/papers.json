@@ -1,8 +1,8 @@
 {
-  "snapshot": "November 28, 2026",
+  "snapshot": "November 29, 2026",
   "papers": [
     {
-      "votes": 114,
+      "votes": 116,
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "arxiv": "2611.34232",
       "desc": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions.",
@@ -13,12 +13,22 @@
       ]
     },
     {
-      "votes": 59,
+      "votes": 60,
       "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
       "arxiv": "2611.31619",
       "desc": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets.",
       "extras": [
         "2 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 9,
+      "title": "Revisiting LLMs as Context Engineers",
+      "arxiv": "2611.30494",
+      "desc": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
+      "extras": [
+        "10 authors",
         "Nov 2026"
       ]
     },
@@ -35,11 +45,22 @@
     },
     {
       "votes": 6,
-      "title": "Revisiting LLMs as Context Engineers",
-      "arxiv": "2611.30494",
-      "desc": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training.",
+      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "arxiv": "2611.30483",
+      "desc": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help.",
+      "tag": "Agents",
       "extras": [
-        "10 authors",
+        "3 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Generation as Reverse Encoding",
+      "arxiv": "2611.34782",
+      "desc": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail.",
+      "extras": [
+        "6 authors",
         "Nov 2026"
       ]
     },
@@ -56,12 +77,22 @@
     },
     {
       "votes": 4,
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "arxiv": "2611.30483",
-      "desc": "AI agents now run statements against production databases, and several of the incidents that followed deleted production data, which came back only through backups or the provider's help.",
-      "tag": "Agents",
+      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "arxiv": "2611.28849",
+      "desc": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved.",
+      "tag": "Multimodal",
       "extras": [
-        "3 authors",
+        "7 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "arxiv": "2611.30025",
+      "desc": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations.",
+      "extras": [
+        "2 authors",
         "Nov 2026"
       ]
     },
@@ -78,32 +109,31 @@
     },
     {
       "votes": 3,
-      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-      "arxiv": "2611.28849",
-      "desc": "When visual context makes an ordinary request unsafe to answer as asked, a blanket refusal may leave the user's need unresolved.",
-      "tag": "Multimodal",
+      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "arxiv": "2611.27112",
+      "desc": "Teams put a one-page rules file in a repository and call it a control on coding agents.",
+      "tag": "Agents",
       "extras": [
-        "7 authors",
         "Nov 2026"
       ]
     },
     {
       "votes": 2,
-      "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
-      "arxiv": "2611.30025",
-      "desc": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations.",
-      "extras": [
-        "2 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Generation as Reverse Encoding",
-      "arxiv": "2611.34782",
-      "desc": "Pretrained visual representations accelerate generative learning by abstracting away appearance and spatial detail.",
+      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
+      "arxiv": "2611.31516",
+      "desc": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate.",
+      "tag": "3D",
       "extras": [
         "6 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+      "arxiv": "2611.31491",
+      "desc": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain.",
+      "extras": [
         "Nov 2026"
       ]
     },
@@ -120,36 +150,6 @@
     },
     {
       "votes": 1,
-      "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
-      "arxiv": "2611.27112",
-      "desc": "Teams put a one-page rules file in a repository and call it a control on coding agents.",
-      "tag": "Agents",
-      "extras": [
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
-      "arxiv": "2611.31516",
-      "desc": "Initialization-free bundle adjustment (InitFree BA) aims to jointly recover camera poses and scene structure without requiring an initial global estimate.",
-      "tag": "3D",
-      "extras": [
-        "6 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
-      "arxiv": "2611.31491",
-      "desc": "Spatial arbitrage pricing theory (S-APT) extends factor models to allow returns to spill over between connected firms, beyond what common risk factors explain.",
-      "extras": [
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 0,
       "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
       "arxiv": "2611.31155",
       "desc": "A publicly available dataset of 62029 rank-23 schemes for 3times3 matrix multiplication is presented.",
