@@ -2,166 +2,124 @@
   "snapshot": "November 30, 2026",
   "papers": [
     {
-      "votes": 45,
+      "votes": 46,
       "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
       "arxiv": "2611.35081",
-      "desc": "World-action models promise to turn predictive scene representations directly into driving decisions.",
-      "extras": [
-        "15 authors",
-        "Nov 2026"
-      ]
+      "desc": "Shows how to run a world-action driving model on a real vehicle, keeping multi-camera context and long-horizon planning inside the onboard compute budget.",
+      "tag": "Robotics",
+      "extras": ["15 authors", "Nov 2026"]
     },
     {
       "votes": 36,
       "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
       "arxiv": "2611.36088",
-      "desc": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.",
-      "tag": "Benchmark",
-      "extras": [
-        "14 authors",
-        "Nov 2026"
-      ]
+      "desc": "A 300-task benchmark for whether an interactive world model stays coherent over 60–180 seconds, not just the first few frames.",
+      "tag": "World Models",
+      "extras": ["14 authors", "Nov 2026"]
     },
     {
       "votes": 21,
       "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
       "arxiv": "2611.37375",
-      "desc": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions.",
-      "tag": "Multimodal",
-      "extras": [
-        "11 authors",
-        "Nov 2026"
-      ]
+      "desc": "A fast visual decision model that keeps scene semantics intact while scoring actions as a distribution instead of a single reused token.",
+      "tag": "Agents",
+      "extras": ["11 authors", "Nov 2026"]
     },
     {
       "votes": 13,
       "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
       "arxiv": "2611.34043",
-      "desc": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback.",
-      "tag": "RL",
-      "extras": [
-        "13 authors",
-        "Nov 2026"
-      ]
+      "desc": "Lets a robot improve from a single demonstration by mixing imitation, selective replay, and a wake–sleep loop when early rewards are rare.",
+      "tag": "Robotics",
+      "extras": ["13 authors", "Nov 2026"]
     },
     {
       "votes": 11,
       "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
       "arxiv": "2611.37359",
-      "desc": "Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance.",
-      "tag": "Agents",
-      "extras": [
-        "11 authors",
-        "Nov 2026"
-      ]
+      "desc": "Keeps a generated world's appearance consistent by storing geometry-aligned memory, instead of relying on a renderer's recent frames.",
+      "tag": "Generative",
+      "extras": ["11 authors", "Nov 2026"]
     },
     {
       "votes": 8,
       "title": "LEAP: Lean as Policy for Verifiable Robot Control",
       "arxiv": "2611.36564",
-      "desc": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths.",
-      "tag": "Agents",
-      "extras": [
-        "7 authors",
-        "Nov 2026"
-      ]
+      "desc": "Represents a manipulation policy in Lean so many valid grasps and paths can be checked, rather than trusting one proposed action.",
+      "tag": "Robotics",
+      "extras": ["7 authors", "Nov 2026"]
     },
     {
       "votes": 7,
       "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
       "arxiv": "2611.36484",
-      "desc": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from one image.",
-      "tag": "Agents",
-      "extras": [
-        "13 authors",
-        "Nov 2026"
-      ]
+      "desc": "Builds 3D assets that an agent can inspect, edit, and reuse in code, instead of emitting a dense uneditable mesh.",
+      "tag": "3D",
+      "extras": ["13 authors", "Nov 2026"]
     },
     {
       "votes": 5,
       "title": "MaLiang: Painting Playable Game Worlds from Numbers",
       "arxiv": "2611.35782",
-      "desc": "Recent playable video generation systems use a simulator to update the game state and a video model to render it.",
-      "tag": "Diffusion",
-      "extras": [
-        "3 authors",
-        "Nov 2026"
-      ]
+      "desc": "Renders a playable game from numeric state directly, skipping the low-poly proxy frames other world models need from a game engine.",
+      "tag": "Generative",
+      "extras": ["3 authors", "Nov 2026"]
     },
     {
       "votes": 3,
       "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
       "arxiv": "2611.34920",
-      "desc": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints.",
+      "desc": "Tests voice agents that must serve several people at once without breaking each user's authority, privacy, or task constraints.",
       "tag": "Agents",
-      "extras": [
-        "10 authors",
-        "Nov 2026"
-      ]
+      "extras": ["10 authors", "Nov 2026"]
     },
     {
       "votes": 3,
       "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
       "arxiv": "2611.30728",
-      "desc": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler.",
-      "extras": [
-        "4 authors",
-        "Nov 2026"
-      ]
+      "desc": "Explains why few-step image samplers change the subject from the same noise seed, and traces the drift to the first low-resolution steps.",
+      "tag": "Generative",
+      "extras": ["4 authors", "Nov 2026"]
     },
     {
       "votes": 2,
       "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
       "arxiv": "2611.35051",
-      "desc": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision.",
-      "tag": "Multimodal",
-      "extras": [
-        "4 authors",
-        "Nov 2026"
-      ]
+      "desc": "Measures which generated answers a multimodal model should keep as training data, using held-out counting tasks as the check.",
+      "tag": "Training",
+      "extras": ["4 authors", "Nov 2026"]
     },
     {
       "votes": 1,
       "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
       "arxiv": "2611.35735",
-      "desc": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage.",
+      "desc": "Relights video with interactive control over where light falls, aimed at real-time feedback rather than a single offline pass.",
       "tag": "CV",
-      "extras": [
-        "6 authors",
-        "Nov 2026"
-      ]
+      "extras": ["6 authors", "Nov 2026"]
     },
     {
       "votes": 1,
       "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
       "arxiv": "2611.36203",
-      "desc": "Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning.",
-      "tag": "3D",
-      "extras": [
-        "8 authors",
-        "Nov 2026"
-      ]
+      "desc": "Recovers metric 3D hand motion from egocentric stereo video, fixing the centimeter-scale position errors of monocular methods.",
+      "tag": "CV",
+      "extras": ["8 authors", "Nov 2026"]
     },
     {
       "votes": 1,
       "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
       "arxiv": "2611.35672",
-      "desc": "Adapting a deployed retrieval encoder can improve domain quality while degrading general retrieval and making existing corpus embeddings incompatible.",
+      "desc": "Adapts a retrieval encoder to a new domain by adding a complementary subspace, leaving the original embeddings usable.",
       "tag": "Retrieval",
-      "extras": [
-        "3 authors",
-        "Nov 2026"
-      ]
+      "extras": ["3 authors", "Nov 2026"]
     },
     {
       "votes": 0,
       "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
       "arxiv": "2611.34627",
-      "desc": "Comparing ensembles, routers and cascades requires the output of every model on every item, and its cost.",
-      "extras": [
-        "2 authors",
-        "Nov 2026"
-      ]
+      "desc": "Stores every model's per-option probabilities so ensembles, routers, and cascades can be compared offline without new inference.",
+      "tag": "Evaluation",
+      "extras": ["2 authors", "Nov 2026"]
     }
   ]
 }
