@@ -1,125 +1,166 @@
 {
-  "snapshot": "November 30, 2026",
+  "snapshot": "December 1, 2026",
   "papers": [
     {
-      "votes": 46,
-      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-      "arxiv": "2611.35081",
-      "desc": "Shows how to run a world-action driving model on a real vehicle, keeping multi-camera context and long-horizon planning inside the onboard compute budget.",
-      "tag": "Robotics",
-      "extras": ["15 authors", "Nov 2026"]
+      "votes": 16,
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "arxiv": "2611.37957",
+      "desc": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services.",
+      "tag": "Benchmark",
+      "extras": [
+        "28 authors",
+        "Nov 2026"
+      ]
     },
     {
-      "votes": 36,
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "arxiv": "2611.36088",
-      "desc": "A 300-task benchmark for whether an interactive world model stays coherent over 60–180 seconds, not just the first few frames.",
-      "tag": "World Models",
-      "extras": ["14 authors", "Nov 2026"]
-    },
-    {
-      "votes": 21,
-      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-      "arxiv": "2611.37375",
-      "desc": "A fast visual decision model that keeps scene semantics intact while scoring actions as a distribution instead of a single reused token.",
-      "tag": "Agents",
-      "extras": ["11 authors", "Nov 2026"]
-    },
-    {
-      "votes": 13,
-      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
-      "arxiv": "2611.34043",
-      "desc": "Lets a robot improve from a single demonstration by mixing imitation, selective replay, and a wake–sleep loop when early rewards are rare.",
-      "tag": "Robotics",
-      "extras": ["13 authors", "Nov 2026"]
-    },
-    {
-      "votes": 11,
-      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
-      "arxiv": "2611.37359",
-      "desc": "Keeps a generated world's appearance consistent by storing geometry-aligned memory, instead of relying on a renderer's recent frames.",
-      "tag": "Generative",
-      "extras": ["11 authors", "Nov 2026"]
-    },
-    {
-      "votes": 8,
-      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
-      "arxiv": "2611.36564",
-      "desc": "Represents a manipulation policy in Lean so many valid grasps and paths can be checked, rather than trusting one proposed action.",
-      "tag": "Robotics",
-      "extras": ["7 authors", "Nov 2026"]
-    },
-    {
-      "votes": 7,
-      "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
-      "arxiv": "2611.36484",
-      "desc": "Builds 3D assets that an agent can inspect, edit, and reuse in code, instead of emitting a dense uneditable mesh.",
-      "tag": "3D",
-      "extras": ["13 authors", "Nov 2026"]
+      "votes": 6,
+      "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
+      "arxiv": "2611.35321",
+      "desc": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student.",
+      "tag": "CV",
+      "extras": [
+        "7 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 5,
-      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
-      "arxiv": "2611.35782",
-      "desc": "Renders a playable game from numeric state directly, skipping the low-poly proxy frames other world models need from a game engine.",
-      "tag": "Generative",
-      "extras": ["3 authors", "Nov 2026"]
+      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
+      "arxiv": "2611.26835",
+      "desc": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling.",
+      "extras": [
+        "5 authors",
+        "Nov 2026"
+      ]
     },
     {
-      "votes": 3,
-      "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "arxiv": "2611.34920",
-      "desc": "Tests voice agents that must serve several people at once without breaking each user's authority, privacy, or task constraints.",
+      "votes": 4,
+      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+      "arxiv": "2611.26722",
+      "desc": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models.",
       "tag": "Agents",
-      "extras": ["10 authors", "Nov 2026"]
+      "extras": [
+        "6 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 3,
-      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-      "arxiv": "2611.30728",
-      "desc": "Explains why few-step image samplers change the subject from the same noise seed, and traces the drift to the first low-resolution steps.",
-      "tag": "Generative",
-      "extras": ["4 authors", "Nov 2026"]
+      "title": "Learning to Persist in Visual Search",
+      "arxiv": "2611.36436",
+      "desc": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones.",
+      "tag": "CV",
+      "extras": [
+        "7 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 2,
-      "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
-      "arxiv": "2611.35051",
-      "desc": "Measures which generated answers a multimodal model should keep as training data, using held-out counting tasks as the check.",
-      "tag": "Training",
-      "extras": ["4 authors", "Nov 2026"]
+      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
+      "arxiv": "2611.36327",
+      "desc": "Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention.",
+      "tag": "Agents",
+      "extras": [
+        "14 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
+      "arxiv": "2611.37526",
+      "desc": "Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it.",
+      "extras": [
+        "Nov 2026"
+      ]
     },
     {
       "votes": 1,
-      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
-      "arxiv": "2611.35735",
-      "desc": "Relights video with interactive control over where light falls, aimed at real-time feedback rather than a single offline pass.",
-      "tag": "CV",
-      "extras": ["6 authors", "Nov 2026"]
+      "title": "Metric 4D Modeling for Embodied Perception",
+      "arxiv": "2611.35119",
+      "desc": "Metric 3D geometry and motion are essential for embodied reasoning.",
+      "tag": "3D",
+      "extras": [
+        "12 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 1,
-      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
-      "arxiv": "2611.36203",
-      "desc": "Recovers metric 3D hand motion from egocentric stereo video, fixing the centimeter-scale position errors of monocular methods.",
-      "tag": "CV",
-      "extras": ["8 authors", "Nov 2026"]
+      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
+      "arxiv": "2611.33474",
+      "desc": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions.",
+      "tag": "VLM",
+      "extras": [
+        "3 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 1,
-      "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
-      "arxiv": "2611.35672",
-      "desc": "Adapts a retrieval encoder to a new domain by adding a complementary subspace, leaving the original embeddings usable.",
+      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+      "arxiv": "2611.36394",
+      "desc": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation.",
+      "tag": "Agents",
+      "extras": [
+        "4 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
+      "arxiv": "2611.37018",
+      "desc": "Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE.",
       "tag": "Retrieval",
-      "extras": ["3 authors", "Nov 2026"]
+      "extras": [
+        "5 authors",
+        "Nov 2026"
+      ]
     },
     {
       "votes": 0,
-      "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
-      "arxiv": "2611.34627",
-      "desc": "Stores every model's per-option probabilities so ensembles, routers, and cascades can be compared offline without new inference.",
-      "tag": "Evaluation",
-      "extras": ["2 authors", "Nov 2026"]
+      "title": "Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning",
+      "arxiv": "2611.35787",
+      "desc": "Modern latent generative models learn strong generative structure through stable, non-adversarial training objectives in their latent generators.",
+      "extras": [
+        "4 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
+      "arxiv": "2611.37461",
+      "desc": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem.",
+      "tag": "CV",
+      "extras": [
+        "4 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
+      "arxiv": "2611.33296",
+      "desc": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew.",
+      "tag": "CV",
+      "extras": [
+        "2 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+      "arxiv": "2611.37090",
+      "desc": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws.",
+      "tag": "CV",
+      "extras": [
+        "9 authors",
+        "Nov 2026"
+      ]
     }
   ]
 }
