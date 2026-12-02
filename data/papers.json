@@ -1,119 +1,131 @@
 {
-  "snapshot": "December 1, 2026",
+  "snapshot": "December 2, 2026",
   "papers": [
     {
-      "votes": 16,
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "arxiv": "2611.37957",
-      "desc": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services.",
-      "tag": "Benchmark",
+      "votes": 55,
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "arxiv": "2612.02356",
+      "desc": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care.",
+      "tag": "Agents",
       "extras": [
-        "28 authors",
-        "Nov 2026"
+        "34 authors",
+        "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "Verifying Visual Claims Step by Step for On-Policy Distillation",
-      "arxiv": "2611.35321",
-      "desc": "On-policy distillation (OPD) for vision-language reasoning can transfer a teacher's visual errors to the student.",
+      "votes": 14,
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "arxiv": "2612.01681",
+      "desc": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns.",
+      "tag": "Agents",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "arxiv": "2612.01153",
+      "desc": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task.",
+      "tag": "RL",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+      "arxiv": "2612.00189",
+      "desc": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence.",
       "tag": "CV",
       "extras": [
-        "7 authors",
+        "4 authors",
         "Nov 2026"
       ]
     },
     {
       "votes": 5,
-      "title": "Non-Expanding Gated Continued Fraction Architecture for Feedforward Layers in Language Models",
-      "arxiv": "2611.26835",
-      "desc": "Recent work has shown that continued fraction inspired neural architectures (CoFrGeNets) can be highly parameter efficient yet performant for language modeling.",
-      "extras": [
-        "5 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
-      "arxiv": "2611.26722",
-      "desc": "To autonomously execute multi-step tasks, enterprise agents must reliably interact with tools, call APIs, or query databases, making tool-calling a fundamental capability of AI models.",
-      "tag": "Agents",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "arxiv": "2611.40699",
+      "desc": "Photography represents one of the largest consumer markets worldwide.",
+      "tag": "Benchmark",
       "extras": [
         "6 authors",
         "Nov 2026"
       ]
     },
     {
-      "votes": 3,
-      "title": "Learning to Persist in Visual Search",
-      "arxiv": "2611.36436",
-      "desc": "When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones.",
-      "tag": "CV",
+      "votes": 2,
+      "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+      "arxiv": "2611.38227",
+      "desc": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω.",
       "extras": [
-        "7 authors",
+        "6 authors",
         "Nov 2026"
       ]
     },
     {
-      "votes": 2,
-      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
-      "arxiv": "2611.36327",
-      "desc": "Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention.",
+      "votes": 1,
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "arxiv": "2612.00173",
+      "desc": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research.",
       "tag": "Agents",
       "extras": [
-        "14 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment",
-      "arxiv": "2611.37526",
-      "desc": "Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and a single caption of it.",
-      "extras": [
+        "8 authors",
         "Nov 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Metric 4D Modeling for Embodied Perception",
-      "arxiv": "2611.35119",
-      "desc": "Metric 3D geometry and motion are essential for embodied reasoning.",
-      "tag": "3D",
-      "extras": [
-        "12 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?",
-      "arxiv": "2611.33474",
-      "desc": "Most vision-language models (VLMs) specialize in offline video understanding; in contrast, their post-trained versions, streaming VLMs, can perform live interactions.",
+      "title": "Steering Policies with Emergent Registers",
+      "arxiv": "2612.01958",
+      "desc": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region.",
       "tag": "VLM",
       "extras": [
-        "3 authors",
-        "Nov 2026"
+        "7 authors",
+        "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
-      "arxiv": "2611.36394",
-      "desc": "Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation.",
+      "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+      "arxiv": "2612.02445",
+      "desc": "Multi-view image collections often contain both sharp and degraded observations of the same scene.",
+      "tag": "CV",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "arxiv": "2611.35121",
+      "desc": "Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use.",
       "tag": "Agents",
       "extras": [
-        "4 authors",
         "Nov 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
-      "arxiv": "2611.37018",
-      "desc": "Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE.",
+      "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "arxiv": "2612.00868",
+      "desc": "Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant.",
       "tag": "Retrieval",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+      "arxiv": "2611.36272",
+      "desc": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization.",
+      "tag": "Diffusion",
       "extras": [
         "5 authors",
         "Nov 2026"
@@ -121,44 +133,32 @@
     },
     {
       "votes": 0,
-      "title": "Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning",
-      "arxiv": "2611.35787",
-      "desc": "Modern latent generative models learn strong generative structure through stable, non-adversarial training objectives in their latent generators.",
+      "title": "Stereo Geometry Transformer",
+      "arxiv": "2612.01501",
+      "desc": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization.",
+      "tag": "3D",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Quantum Negativity Is Monogamous",
+      "arxiv": "2611.40361",
+      "desc": "He and Vidal conjectured that the squared negativity obeys N_{AB}^2+N_{AC}^2 le N_{A|BC}^2 for every pure state of three parties.",
+      "extras": [
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+      "arxiv": "2611.23855",
+      "desc": "Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course.",
+      "tag": "Agents",
       "extras": [
         "4 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video",
-      "arxiv": "2611.37461",
-      "desc": "Reconstructing a deforming surface from multi-view video that is both accurate in every frame and in dense correspondence over time remains an open problem.",
-      "tag": "CV",
-      "extras": [
-        "4 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
-      "arxiv": "2611.33296",
-      "desc": "We introduce CoSMo, a compact spectral space of body motion in video, in which each motion is a single code that can be compared and edited without training, transferred to a new subject, interpolated, composed, scaled in intensity and detail, or sampled anew.",
-      "tag": "CV",
-      "extras": [
-        "2 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-      "arxiv": "2611.37090",
-      "desc": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws.",
-      "tag": "CV",
-      "extras": [
-        "9 authors",
         "Nov 2026"
       ]
     }
