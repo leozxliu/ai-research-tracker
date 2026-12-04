@@ -1,43 +1,87 @@
 {
-  "snapshot": "December 3, 2026",
+  "snapshot": "December 4, 2026",
   "papers": [
     {
-      "votes": 33,
-      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-      "arxiv": "2612.02018",
-      "desc": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging.",
-      "tag": "Agents",
+      "votes": 9,
+      "title": "Probabilistic Transformers for Generative Models",
+      "arxiv": "2612.05810",
+      "desc": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit.",
       "extras": [
-        "22 authors",
+        "6 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 26,
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "arxiv": "2612.01618",
-      "desc": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context.",
-      "tag": "Multimodal",
+      "votes": 8,
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "arxiv": "2612.06318",
+      "desc": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
+      "tag": "Diffusion",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 7,
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "arxiv": "2612.04123",
+      "desc": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
+      "tag": "Retrieval",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "arxiv": "2612.04874",
+      "desc": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.",
+      "tag": "Agents",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "arxiv": "2612.06161",
+      "desc": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents.",
+      "tag": "Agents",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+      "arxiv": "2611.33145",
+      "desc": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated.",
+      "tag": "VLM",
+      "extras": [
+        "8 authors",
+        "Nov 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "arxiv": "2612.06207",
+      "desc": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
+      "tag": "Diffusion",
       "extras": [
         "9 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 8,
-      "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
-      "arxiv": "2611.36547",
-      "desc": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models.",
-      "extras": [
-        "2 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 8,
-      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
-      "arxiv": "2611.35460",
-      "desc": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions.",
+      "votes": 1,
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "arxiv": "2612.02295",
+      "desc": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
       "tag": "Agents",
       "extras": [
         "3 authors",
@@ -45,120 +89,76 @@
       ]
     },
     {
-      "votes": 8,
-      "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-      "arxiv": "2612.04228",
-      "desc": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time.",
-      "tag": "CV",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
-      "arxiv": "2611.37479",
-      "desc": "Generating physically coherent videos from a first frame, a scene description, and an action instruction requires coordinating subject motion with scene geometry and visibility over time.",
-      "tag": "3D",
-      "extras": [
-        "7 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
-      "arxiv": "2612.03790",
-      "desc": "Feed-forward 3D reconstruction models have made remarkable progress in recovering camera poses and dense geometry from unposed images.",
-      "tag": "3D",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
-      "arxiv": "2612.00098",
-      "desc": "Consistent long video generation requires preserving entity identity while tracking evolving states.",
-      "tag": "Agents",
-      "extras": [
-        "10 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
-      "arxiv": "2611.39516",
-      "desc": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests.",
-      "tag": "Agents",
-      "extras": [
-        "73 authors",
-        "Nov 2026"
-      ]
-    },
-    {
       "votes": 1,
-      "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
-      "arxiv": "2612.01612",
-      "desc": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) distance and motion measurements.",
+      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+      "arxiv": "2603.26738",
+      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
       "tag": "VLM",
       "extras": [
-        "8 authors",
+        "13 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
-      "arxiv": "2612.02878",
-      "desc": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation.",
-      "tag": "Agents",
+      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+      "arxiv": "2612.03699",
+      "desc": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state.",
       "extras": [
-        "9 authors",
+        "5 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
-      "arxiv": "2612.00140",
-      "desc": "Spatial world modeling requires collecting evidence across viewpoints and maintaining it in a persistent state for predictions at unobserved views.",
-      "tag": "3D",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "arxiv": "2612.05100",
+      "desc": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
       "extras": [
-        "6 authors",
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+      "arxiv": "2611.36740",
+      "desc": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment.",
+      "tag": "Multimodal",
+      "extras": [
+        "3 authors",
         "Nov 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
-      "arxiv": "2612.02623",
-      "desc": "Cross-view geo-localization (CVGL) matches a street-view query, typically a panorama, to a geo-tagged satellite reference image of the same location.",
+      "votes": 0,
+      "title": "A possible path towards intelligence",
+      "arxiv": "2612.02533",
+      "desc": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question.",
+      "tag": "Diffusion",
       "extras": [
-        "6 authors",
+        "4 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "arxiv": "2612.02459",
-      "desc": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it.",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "arxiv": "2612.04759",
+      "desc": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on.",
+      "tag": "Diffusion",
       "extras": [
-        "Oct 2026"
+        "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
-      "arxiv": "2612.04204",
-      "desc": "The orientations of objects in a video are not independent: the surrounding scene and the other objects provide cues about an object's orientation, and the way it changes over time provides another.",
-      "tag": "CV",
+      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+      "arxiv": "2612.04567",
+      "desc": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information.",
+      "tag": "Retrieval",
       "extras": [
-        "8 authors",
+        "3 authors",
         "Dec 2026"
       ]
     }
