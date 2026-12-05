@@ -1,40 +1,8 @@
 {
-  "snapshot": "December 4, 2026",
+  "snapshot": "December 5, 2026",
   "papers": [
     {
       "votes": 9,
-      "title": "Probabilistic Transformers for Generative Models",
-      "arxiv": "2612.05810",
-      "desc": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit.",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 8,
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "arxiv": "2612.06318",
-      "desc": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.",
-      "tag": "Diffusion",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 7,
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "arxiv": "2612.04123",
-      "desc": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
-      "tag": "Retrieval",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 6,
       "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
       "arxiv": "2612.04874",
       "desc": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.",
@@ -45,7 +13,29 @@
       ]
     },
     {
-      "votes": 3,
+      "votes": 8,
+      "title": "Variable-size Discovery and Representation of Atomic Propositions",
+      "arxiv": "2612.04123",
+      "desc": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
+      "tag": "Retrieval",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 7,
+      "title": "Diffusion-Based View Synthesis Revisited",
+      "arxiv": "2612.06207",
+      "desc": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
+      "tag": "Diffusion",
+      "extras": [
+        "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
       "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
       "arxiv": "2612.06161",
       "desc": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents.",
@@ -56,7 +46,7 @@
       ]
     },
     {
-      "votes": 2,
+      "votes": 4,
       "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
       "arxiv": "2611.33145",
       "desc": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated.",
@@ -67,13 +57,66 @@
       ]
     },
     {
-      "votes": 1,
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "arxiv": "2612.06207",
-      "desc": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
-      "tag": "Diffusion",
+      "votes": 3,
+      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+      "arxiv": "2603.26738",
+      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
+      "tag": "VLM",
+      "extras": [
+        "13 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "arxiv": "2612.04936",
+      "desc": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+      "tag": "Agents",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "IPE: Inverse Physics Engine for Video",
+      "arxiv": "2612.06280",
+      "desc": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene.",
+      "tag": "CV",
       "extras": [
         "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+      "arxiv": "2612.03699",
+      "desc": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state.",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "arxiv": "2612.05100",
+      "desc": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+      "arxiv": "2612.02599",
+      "desc": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world.",
+      "tag": "Agents",
+      "extras": [
+        "4 authors",
         "Dec 2026"
       ]
     },
@@ -89,34 +132,14 @@
       ]
     },
     {
-      "votes": 1,
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "arxiv": "2603.26738",
-      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
-      "tag": "VLM",
+      "votes": 0,
+      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+      "arxiv": "2610.10703",
+      "desc": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications.",
+      "tag": "Benchmark",
       "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "arxiv": "2612.03699",
-      "desc": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state.",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "arxiv": "2612.05100",
-      "desc": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
+        "10 authors",
+        "Nov 2026"
       ]
     },
     {
@@ -138,27 +161,6 @@
       "tag": "Diffusion",
       "extras": [
         "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "arxiv": "2612.04759",
-      "desc": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on.",
-      "tag": "Diffusion",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "arxiv": "2612.04567",
-      "desc": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information.",
-      "tag": "Retrieval",
-      "extras": [
-        "3 authors",
         "Dec 2026"
       ]
     }
