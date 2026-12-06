@@ -1,8 +1,8 @@
 {
-  "snapshot": "December 5, 2026",
+  "snapshot": "December 6, 2026",
   "papers": [
     {
-      "votes": 9,
+      "votes": 10,
       "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
       "arxiv": "2612.04874",
       "desc": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "votes": 8,
+      "votes": 10,
       "title": "Variable-size Discovery and Representation of Atomic Propositions",
       "arxiv": "2612.04123",
       "desc": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
@@ -58,23 +58,23 @@
     },
     {
       "votes": 3,
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "arxiv": "2603.26738",
-      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
-      "tag": "VLM",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
       "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
       "arxiv": "2612.04936",
       "desc": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
       "tag": "Agents",
       "extras": [
         "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+      "arxiv": "2603.26738",
+      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
+      "tag": "VLM",
+      "extras": [
+        "13 authors",
         "Dec 2026"
       ]
     },
@@ -87,6 +87,17 @@
       "extras": [
         "9 authors",
         "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "arxiv": "2612.02295",
+      "desc": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
+      "tag": "Agents",
+      "extras": [
+        "3 authors",
+        "Nov 2026"
       ]
     },
     {
@@ -118,17 +129,6 @@
       "extras": [
         "4 authors",
         "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
-      "arxiv": "2612.02295",
-      "desc": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
-      "tag": "Agents",
-      "extras": [
-        "3 authors",
-        "Nov 2026"
       ]
     },
     {
