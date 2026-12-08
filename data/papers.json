@@ -2,95 +2,85 @@
   "snapshot": "December 8, 2026",
   "papers": [
     {
-      "votes": 14,
-      "title": "Asynchronous Agentic Poisoning",
-      "arxiv": "2612.06851",
-      "desc": "LLM agents are increasingly studied as systems that can self-evolve during deployment.",
+      "votes": 7,
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "arxiv": "2612.11484",
+      "desc": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window.",
       "tag": "Agents",
       "extras": [
-        "4 authors",
+        "360 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 10,
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "arxiv": "2612.07331",
-      "desc": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown.",
+      "votes": 6,
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "arxiv": "2612.11686",
+      "desc": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera.",
+      "tag": "Agents",
       "extras": [
-        "2 authors",
+        "11 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 10,
-      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
-      "arxiv": "2611.02509",
-      "desc": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers.",
+      "votes": 5,
+      "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+      "arxiv": "2612.10781",
+      "desc": "Task success is the standard filter for keeping robot demonstrations.",
+      "tag": "3D",
       "extras": [
-        "2 authors",
+        "5 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 7,
-      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-      "arxiv": "2612.06330",
-      "desc": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization.",
+      "votes": 3,
+      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+      "arxiv": "2612.04778",
+      "desc": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text.",
+      "tag": "Multimodal",
       "extras": [
-        "3 authors",
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+      "arxiv": "2612.10511",
+      "desc": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields deeply unsaturated evaluations.",
+      "tag": "Agents",
+      "extras": [
+        "30 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
+      "arxiv": "2612.11421",
+      "desc": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end performance: delays propagate across devices, while local speedups often fail to shorten step time.",
+      "extras": [
+        "22 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+      "arxiv": "2612.00324",
+      "desc": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android.",
+      "tag": "Audio",
+      "extras": [
         "Nov 2026"
       ]
     },
     {
-      "votes": 4,
-      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-      "arxiv": "2612.06252",
-      "desc": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts.",
-      "tag": "Agents",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
-      "arxiv": "2612.06478",
-      "desc": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency.",
-      "tag": "Agents",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "arxiv": "2612.06945",
-      "desc": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others.",
-      "tag": "Agents",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "arxiv": "2612.07837",
-      "desc": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only.",
-      "tag": "CV",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-      "arxiv": "2612.07718",
-      "desc": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking.",
+      "votes": 1,
+      "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+      "arxiv": "2609.33066",
+      "desc": "Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM).",
       "extras": [
         "4 authors",
         "Dec 2026"
@@ -98,63 +88,73 @@
     },
     {
       "votes": 1,
-      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
-      "arxiv": "2612.07612",
-      "desc": "Proactive streaming video assistants must repeatedly decide when to speak, while avoiding premature, repetitive, or incorrect statements.",
+      "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+      "arxiv": "2612.11656",
+      "desc": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior.",
       "tag": "CV",
       "extras": [
-        "7 authors",
+        "12 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Rethinking Text-First Pretraining for Audio Language Models",
-      "arxiv": "2612.06721",
-      "desc": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining.",
-      "tag": "Audio",
+      "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
+      "arxiv": "2612.10113",
+      "desc": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it.",
+      "tag": "CV",
       "extras": [
-        "8 authors",
+        "12 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
-      "arxiv": "2612.04896",
-      "desc": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery.",
-      "tag": "Agents",
+      "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+      "arxiv": "2612.10013",
+      "desc": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations.",
+      "tag": "RL",
       "extras": [
-        "9 authors",
+        "6 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-      "arxiv": "2612.07598",
-      "desc": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose.",
+      "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+      "arxiv": "2612.08354",
+      "desc": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality.",
       "extras": [
-        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "arxiv": "2612.11691",
+      "desc": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew.",
+      "tag": "RL",
+      "extras": [
+        "5 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-      "arxiv": "2612.02437",
-      "desc": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy.",
+      "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+      "arxiv": "2611.35512",
+      "desc": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them.",
+      "tag": "Multimodal",
       "extras": [
-        "7 authors",
-        "Dec 2026"
+        "4 authors",
+        "Nov 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-      "arxiv": "2612.07857",
-      "desc": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests.",
-      "tag": "Agents",
+      "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
+      "arxiv": "2612.10752",
+      "desc": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers.",
       "extras": [
         "3 authors",
         "Dec 2026"
