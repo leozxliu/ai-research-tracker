@@ -1,23 +1,32 @@
 {
-  "snapshot": "December 6, 2026",
+  "snapshot": "December 8, 2026",
   "papers": [
     {
-      "votes": 10,
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "arxiv": "2612.04874",
-      "desc": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion.",
+      "votes": 14,
+      "title": "Asynchronous Agentic Poisoning",
+      "arxiv": "2612.06851",
+      "desc": "LLM agents are increasingly studied as systems that can self-evolve during deployment.",
       "tag": "Agents",
       "extras": [
-        "8 authors",
+        "4 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 10,
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "arxiv": "2612.04123",
-      "desc": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence.",
-      "tag": "Retrieval",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "arxiv": "2612.07331",
+      "desc": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown.",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 10,
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "arxiv": "2611.02509",
+      "desc": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers.",
       "extras": [
         "2 authors",
         "Dec 2026"
@@ -25,42 +34,30 @@
     },
     {
       "votes": 7,
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "arxiv": "2612.06207",
-      "desc": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations.",
-      "tag": "Diffusion",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 6,
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "arxiv": "2612.06161",
-      "desc": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents.",
-      "tag": "Agents",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "arxiv": "2612.06330",
+      "desc": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization.",
       "extras": [
         "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
-      "arxiv": "2611.33145",
-      "desc": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated.",
-      "tag": "VLM",
-      "extras": [
-        "8 authors",
         "Nov 2026"
       ]
     },
     {
+      "votes": 4,
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "arxiv": "2612.06252",
+      "desc": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts.",
+      "tag": "Agents",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
       "votes": 3,
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "arxiv": "2612.04936",
-      "desc": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development.",
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "arxiv": "2612.06478",
+      "desc": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency.",
       "tag": "Agents",
       "extras": [
         "7 authors",
@@ -69,52 +66,31 @@
     },
     {
       "votes": 3,
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "arxiv": "2603.26738",
-      "desc": "Sleep staging is essential for sleep assessment and disorder diagnosis.",
-      "tag": "VLM",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "IPE: Inverse Physics Engine for Video",
-      "arxiv": "2612.06280",
-      "desc": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene.",
-      "tag": "CV",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
-      "arxiv": "2612.02295",
-      "desc": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "arxiv": "2612.06945",
+      "desc": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others.",
       "tag": "Agents",
       "extras": [
-        "3 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "arxiv": "2612.03699",
-      "desc": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state.",
-      "extras": [
-        "5 authors",
+        "7 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 2,
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "arxiv": "2612.05100",
-      "desc": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed.",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "arxiv": "2612.07837",
+      "desc": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only.",
+      "tag": "CV",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "arxiv": "2612.07718",
+      "desc": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking.",
       "extras": [
         "4 authors",
         "Dec 2026"
@@ -122,45 +98,65 @@
     },
     {
       "votes": 1,
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "arxiv": "2612.02599",
-      "desc": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world.",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "arxiv": "2612.07612",
+      "desc": "Proactive streaming video assistants must repeatedly decide when to speak, while avoiding premature, repetitive, or incorrect statements.",
+      "tag": "CV",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "arxiv": "2612.06721",
+      "desc": "How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only language model and then adding audio tokens through continued pretraining.",
+      "tag": "Audio",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "arxiv": "2612.04896",
+      "desc": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery.",
       "tag": "Agents",
       "extras": [
-        "4 authors",
+        "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "arxiv": "2612.07598",
+      "desc": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose.",
+      "extras": [
+        "2 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
-      "arxiv": "2610.10703",
-      "desc": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications.",
-      "tag": "Benchmark",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "arxiv": "2612.02437",
+      "desc": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy.",
       "extras": [
-        "10 authors",
-        "Nov 2026"
+        "7 authors",
+        "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
-      "arxiv": "2611.36740",
-      "desc": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment.",
-      "tag": "Multimodal",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "arxiv": "2612.07857",
+      "desc": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests.",
+      "tag": "Agents",
       "extras": [
         "3 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "A possible path towards intelligence",
-      "arxiv": "2612.02533",
-      "desc": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question.",
-      "tag": "Diffusion",
-      "extras": [
-        "4 authors",
         "Dec 2026"
       ]
     }
