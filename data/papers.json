@@ -1,163 +1,163 @@
 {
-  "snapshot": "December 10, 2026",
+  "snapshot": "December 11, 2026",
   "papers": [
     {
-      "votes": 57,
-      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-      "arxiv": "2612.00978",
-      "desc": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging.",
+      "votes": 35,
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "arxiv": "2612.17172",
+      "desc": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
       "tag": "Agents",
       "extras": [
-        "26 authors",
+        "20 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 20,
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "arxiv": "2612.13699",
-      "desc": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI).",
-      "tag": "Agents",
+      "votes": 17,
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "arxiv": "2612.17346",
+      "desc": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels.",
+      "tag": "Diffusion",
       "extras": [
-        "9 authors",
+        "10 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 16,
-      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-      "arxiv": "2612.13082",
-      "desc": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis.",
-      "tag": "Agents",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "arxiv": "2612.16321",
+      "desc": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection.",
+      "tag": "Multimodal",
       "extras": [
-        "8 authors",
+        "24 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 13,
-      "title": "A Simple World Action Model",
-      "arxiv": "2612.07966",
-      "desc": "World action models (WAMs) use visual world modeling to guide action prediction from current observations.",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 11,
-      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
-      "arxiv": "2612.11879",
-      "desc": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation.",
-      "tag": "Training",
+      "votes": 9,
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "arxiv": "2612.17335",
+      "desc": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive.",
+      "tag": "3D",
       "extras": [
         "11 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 10,
-      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "arxiv": "2612.11416",
-      "desc": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories.",
+      "votes": 8,
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "arxiv": "2612.15910",
+      "desc": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance.",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 8,
+      "title": "Can Coding Agents Build Search Engines?",
+      "arxiv": "2612.16984",
+      "desc": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization.",
       "tag": "Agents",
       "extras": [
-        "5 authors",
+        "13 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 7,
+      "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "arxiv": "2612.16893",
+      "desc": "Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging.",
+      "tag": "CV",
+      "extras": [
+        "13 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 7,
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "arxiv": "2612.05288",
+      "desc": "Language-model agents work inside a harness, the loop that builds the model's context and executes its actions.",
+      "tag": "Agents",
+      "extras": [
+        "7 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 4,
-      "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
-      "arxiv": "2612.13358",
-      "desc": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model.",
-      "tag": "CV",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "arxiv": "2612.13678",
-      "desc": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified.",
-      "tag": "CV",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-      "arxiv": "2612.12957",
-      "desc": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent.",
+      "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+      "arxiv": "2612.17119",
+      "desc": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge.",
       "tag": "Agents",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Exploring Visual Representations for World-Action Models",
-      "arxiv": "2612.12528",
-      "desc": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take.",
-      "tag": "CV",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
-      "arxiv": "2611.40052",
-      "desc": "AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior.",
-      "tag": "Agents",
-      "extras": [
-        "5 authors",
-        "Nov 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
-      "arxiv": "2612.14271",
-      "desc": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications.",
-      "tag": "3D",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
-      "arxiv": "2612.14317",
-      "desc": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens.",
-      "tag": "Audio",
       "extras": [
         "8 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 0,
-      "title": "Effective Lead Time and Decomposition Leakage in Data-Driven Forecasts of Solar Activity Indices",
-      "arxiv": "2612.13495",
-      "desc": "Data-driven forecasts of solar activity indices are often scored on centred-smoothed targets, and many use a signal decomposition.",
+      "votes": 3,
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "arxiv": "2612.16424",
+      "desc": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint.",
       "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+      "arxiv": "2612.15170",
+      "desc": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where.",
+      "tag": "Multimodal",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+      "arxiv": "2612.17232",
+      "desc": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should.",
+      "tag": "CV",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "arxiv": "2612.16034",
+      "desc": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number.",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "arxiv": "2612.17345",
+      "desc": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object.",
+      "tag": "Agents",
+      "extras": [
+        "7 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens",
-      "arxiv": "2612.12068",
-      "desc": "Visual-inertial odometry requires the camera intrinsics and the extrinsics to an inertial measurement unit (IMU), which are often unknown or outdated.",
-      "tag": "CV",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "arxiv": "2612.15466",
+      "desc": "AI systems are starting to solve scientific problems beyond human reach.",
+      "tag": "Agents",
       "extras": [
         "2 authors",
         "Dec 2026"
