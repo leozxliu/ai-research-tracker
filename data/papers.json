@@ -1,6 +1,17 @@
 {
-  "snapshot": "December 12, 2026",
+  "snapshot": "December 13, 2026",
   "papers": [
+    {
+      "votes": 28,
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "arxiv": "2611.38678",
+      "desc": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students.",
+      "tag": "CV",
+      "extras": [
+        "8 authors",
+        "Nov 2026"
+      ]
+    },
     {
       "votes": 23,
       "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
@@ -13,13 +24,35 @@
       ]
     },
     {
-      "votes": 19,
+      "votes": 21,
       "title": "Real-Time VLAs with World Model Foresight",
       "arxiv": "2612.17132",
       "desc": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
       "tag": "VLM",
       "extras": [
         "10 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "arxiv": "2612.15277",
+      "desc": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
+      "tag": "Training",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "arxiv": "2612.17284",
+      "desc": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models.",
+      "tag": "CV",
+      "extras": [
+        "5 authors",
         "Dec 2026"
       ]
     },
@@ -35,28 +68,6 @@
       ]
     },
     {
-      "votes": 5,
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "arxiv": "2612.15277",
-      "desc": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
-      "tag": "Training",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "arxiv": "2612.17284",
-      "desc": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models.",
-      "tag": "CV",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 4,
       "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
       "arxiv": "2612.13194",
@@ -64,6 +75,17 @@
       "tag": "3D",
       "extras": [
         "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "arxiv": "2612.07307",
+      "desc": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs.",
+      "tag": "Agents",
+      "extras": [
+        "6 authors",
         "Dec 2026"
       ]
     },
@@ -80,13 +102,12 @@
     },
     {
       "votes": 2,
-      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
-      "arxiv": "2611.38678",
-      "desc": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students.",
-      "tag": "CV",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "arxiv": "2612.14114",
+      "desc": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning.",
       "extras": [
-        "8 authors",
-        "Nov 2026"
+        "5 authors",
+        "Dec 2026"
       ]
     },
     {
@@ -102,32 +123,11 @@
     },
     {
       "votes": 2,
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "arxiv": "2612.07307",
-      "desc": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs.",
-      "tag": "Agents",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
       "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
       "arxiv": "2609.38492",
       "desc": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0).",
       "extras": [
         "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "arxiv": "2612.14114",
-      "desc": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning.",
-      "extras": [
-        "5 authors",
         "Dec 2026"
       ]
     },
