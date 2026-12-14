@@ -1,8 +1,8 @@
 {
-  "snapshot": "December 13, 2026",
+  "snapshot": "December 14, 2026",
   "papers": [
     {
-      "votes": 28,
+      "votes": 32,
       "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
       "arxiv": "2611.38678",
       "desc": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students.",
@@ -13,35 +13,35 @@
       ]
     },
     {
-      "votes": 23,
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "arxiv": "2612.16694",
-      "desc": "Pretrained image editors process every image token at every denoising step.",
+      "votes": 15,
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "arxiv": "2612.15490",
+      "desc": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur.",
       "tag": "CV",
       "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 21,
-      "title": "Real-Time VLAs with World Model Foresight",
-      "arxiv": "2612.17132",
-      "desc": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
-      "tag": "VLM",
-      "extras": [
-        "10 authors",
+        "9 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 6,
-      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
-      "arxiv": "2612.15277",
-      "desc": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution.",
-      "tag": "Training",
+      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+      "arxiv": "2612.13194",
+      "desc": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence.",
+      "tag": "3D",
       "extras": [
-        "11 authors",
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "arxiv": "2612.18324",
+      "desc": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech.",
+      "tag": "RL",
+      "extras": [
+        "13 authors",
         "Dec 2026"
       ]
     },
@@ -57,40 +57,18 @@
       ]
     },
     {
-      "votes": 5,
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "arxiv": "2612.16400",
-      "desc": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations.",
-      "tag": "Agents",
+      "votes": 4,
+      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+      "arxiv": "2612.12662",
+      "desc": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages.",
+      "tag": "CV",
       "extras": [
-        "6 authors",
+        "11 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 4,
-      "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
-      "arxiv": "2612.13194",
-      "desc": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence.",
-      "tag": "3D",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
-      "arxiv": "2612.07307",
-      "desc": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs.",
-      "tag": "Agents",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
       "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
       "arxiv": "2612.08451",
       "desc": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs.",
@@ -101,7 +79,7 @@
       ]
     },
     {
-      "votes": 2,
+      "votes": 4,
       "title": "Preserving Task Principles in Recursive Self-Play",
       "arxiv": "2612.14114",
       "desc": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning.",
@@ -111,7 +89,18 @@
       ]
     },
     {
-      "votes": 2,
+      "votes": 3,
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "arxiv": "2612.12533",
+      "desc": "Adapting tool-using agents to new API ecosystems presents two challenges.",
+      "tag": "Agents",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
       "title": "How to Train a Frontier LLM-based ASR Model",
       "arxiv": "2612.15931",
       "desc": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM).",
@@ -123,26 +112,17 @@
     },
     {
       "votes": 2,
-      "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
-      "arxiv": "2609.38492",
-      "desc": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0).",
+      "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+      "arxiv": "2612.03282",
+      "desc": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling.",
+      "tag": "CV",
       "extras": [
-        "4 authors",
+        "10 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
-      "arxiv": "2612.16508",
-      "desc": "Flow models are often post-trained with non-differentiable rewards.",
-      "extras": [
-        "12 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
+      "votes": 2,
       "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
       "arxiv": "2612.09231",
       "desc": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities.",
@@ -153,13 +133,34 @@
       ]
     },
     {
-      "votes": 0,
-      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-      "arxiv": "2612.16118",
-      "desc": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling.",
-      "tag": "VLM",
+      "votes": 2,
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "arxiv": "2612.16508",
+      "desc": "Flow models are often post-trained with non-differentiable rewards.",
       "extras": [
-        "9 authors",
+        "12 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+      "arxiv": "2612.18167",
+      "desc": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations.",
+      "tag": "Agents",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "arxiv": "2612.14598",
+      "desc": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters.",
+      "tag": "Agents",
+      "extras": [
+        "8 authors",
         "Dec 2026"
       ]
     }
