@@ -2,149 +2,107 @@
   "snapshot": "December 16, 2026",
   "papers": [
     {
-      "votes": 31,
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "arxiv": "2612.22951",
-      "desc": "We aim for a world that is not authored in advance but grows wherever the user goes.",
-      "tag": "Agents",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 26,
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "arxiv": "2612.22573",
-      "desc": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid.",
-      "tag": "3D",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 19,
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "arxiv": "2612.11004",
-      "desc": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it.",
-      "tag": "Audio",
-      "extras": [
-        "10 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 8,
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "arxiv": "2612.24999",
-      "desc": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms.",
-      "tag": "RL",
-      "extras": [
-        "27 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 8,
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "arxiv": "2612.24800",
-      "desc": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming.",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 7,
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "arxiv": "2612.13532",
-      "desc": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure.",
-      "tag": "Multimodal",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
-      "arxiv": "2612.15996",
-      "desc": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation.",
-      "tag": "VLM",
-      "extras": [
-        "12 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
-      "arxiv": "2612.20844",
-      "desc": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts.",
-      "tag": "RL",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "arxiv": "2612.24780",
-      "desc": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations.",
+      "votes": 10,
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "arxiv": "2612.24502",
+      "desc": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process.",
       "tag": "CV",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
-      "arxiv": "2612.21700",
-      "desc": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections.",
-      "tag": "CV",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
-      "arxiv": "2612.24370",
-      "desc": "We present AstroWM, an astronomical world model for transient forecasting.",
       "extras": [
         "7 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
-      "arxiv": "2612.12933",
-      "desc": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW.",
-      "tag": "Training",
+      "votes": 7,
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "arxiv": "2612.24625",
+      "desc": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.",
+      "tag": "Agents",
       "extras": [
-        "5 authors",
+        "8 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
-      "arxiv": "2612.24932",
-      "desc": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing.",
+      "votes": 6,
+      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+      "arxiv": "2612.15111",
+      "desc": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation.",
+      "tag": "RL",
       "extras": [
+        "8 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
-      "arxiv": "2612.21000",
-      "desc": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.",
+      "votes": 6,
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "arxiv": "2612.24280",
+      "desc": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
+      "tag": "Agents",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "arxiv": "2612.25075",
+      "desc": "Today's neural networks learn from text, images, or code.",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "arxiv": "2612.21921",
+      "desc": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context.",
+      "tag": "Audio",
+      "extras": [
+        "15 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "arxiv": "2612.25078",
+      "desc": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured.",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+      "arxiv": "2612.12963",
+      "desc": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time.",
+      "tag": "3D",
+      "extras": [
+        "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "arxiv": "2612.20089",
+      "desc": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence.",
+      "tag": "CV",
+      "extras": [
+        "15 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "arxiv": "2612.18018",
+      "desc": "Efficient inference is essential to both developing and deploying large language models (LLMs).",
       "extras": [
         "8 authors",
         "Dec 2026"
@@ -152,12 +110,56 @@
     },
     {
       "votes": 1,
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "arxiv": "2612.24835",
-      "desc": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline.",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "arxiv": "2612.22969",
+      "desc": "Skills capture procedural knowledge that helps agents solve complex tasks.",
+      "tag": "Agents",
+      "extras": [
+        "5 authors",
+        "Sep 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+      "arxiv": "2612.12715",
+      "desc": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text.",
+      "tag": "Multimodal",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+      "arxiv": "2612.20218",
+      "desc": "Robots and augmented-reality systems must track objects as their cameras move.",
+      "tag": "VLM",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "arxiv": "2612.24482",
+      "desc": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features.",
       "tag": "CV",
       "extras": [
-        "6 authors",
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "arxiv": "2612.25016",
+      "desc": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video.",
+      "tag": "CV",
+      "extras": [
+        "7 authors",
         "Dec 2026"
       ]
     }
