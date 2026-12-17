@@ -1,141 +1,129 @@
 {
-  "snapshot": "December 16, 2026",
+  "snapshot": "December 17, 2026",
   "papers": [
     {
-      "votes": 10,
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "arxiv": "2612.24502",
-      "desc": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process.",
+      "votes": 53,
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "arxiv": "2612.25958",
+      "desc": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution.",
       "tag": "CV",
       "extras": [
-        "7 authors",
+        "43 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 7,
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "arxiv": "2612.24625",
-      "desc": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction.",
+      "votes": 27,
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "arxiv": "2611.09218",
+      "desc": "Automated harness optimization improves agents by learning from trajectories and task feedback.",
       "tag": "Agents",
       "extras": [
-        "8 authors",
+        "13 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-      "arxiv": "2612.15111",
-      "desc": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation.",
-      "tag": "RL",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 6,
-      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-      "arxiv": "2612.24280",
-      "desc": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
+      "votes": 13,
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "arxiv": "2612.25636",
+      "desc": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it.",
       "tag": "Agents",
       "extras": [
-        "7 authors",
+        "26 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 4,
-      "title": "Theta: A Foundation Model of Neural Networks",
-      "arxiv": "2612.25075",
-      "desc": "Today's neural networks learn from text, images, or code.",
+      "votes": 13,
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "arxiv": "2612.26249",
+      "desc": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion).",
+      "tag": "Multimodal",
       "extras": [
-        "11 authors",
+        "10 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 3,
-      "title": "Fish Audio Automatic Turn Detection Technical Report",
-      "arxiv": "2612.21921",
-      "desc": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context.",
+      "votes": 12,
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "arxiv": "2612.27220",
+      "desc": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments.",
       "tag": "Audio",
-      "extras": [
-        "15 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-      "arxiv": "2612.25078",
-      "desc": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured.",
       "extras": [
         "2 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 2,
-      "title": "WildTrack3D: Metric 3D Tracking in the Wild",
-      "arxiv": "2612.12963",
-      "desc": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time.",
-      "tag": "3D",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-      "arxiv": "2612.20089",
-      "desc": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence.",
-      "tag": "CV",
-      "extras": [
-        "15 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
-      "arxiv": "2612.18018",
-      "desc": "Efficient inference is essential to both developing and deploying large language models (LLMs).",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "arxiv": "2612.22969",
-      "desc": "Skills capture procedural knowledge that helps agents solve complex tasks.",
+      "votes": 6,
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "arxiv": "2612.19034",
+      "desc": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery.",
       "tag": "Agents",
       "extras": [
         "5 authors",
-        "Sep 2026"
+        "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
-      "arxiv": "2612.12715",
-      "desc": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text.",
-      "tag": "Multimodal",
+      "votes": 6,
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "arxiv": "2612.26213",
+      "desc": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds.",
+      "tag": "Agents",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Implicit Neural Tokenizers",
+      "arxiv": "2612.26601",
+      "desc": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
+      "tag": "RL",
       "extras": [
         "5 authors",
         "Dec 2026"
       ]
     },
     {
+      "votes": 2,
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
+      "arxiv": "2612.27224",
+      "desc": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects.",
+      "tag": "CV",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "arxiv": "2612.09835",
+      "desc": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+      "arxiv": "2612.07094",
+      "desc": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models.",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
       "votes": 1,
-      "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
-      "arxiv": "2612.20218",
-      "desc": "Robots and augmented-reality systems must track objects as their cameras move.",
-      "tag": "VLM",
+      "title": "Fast Weight External Memory",
+      "arxiv": "2612.27029",
+      "desc": "Language models memorize vast amounts of world knowledge in their parameters during training.",
       "extras": [
         "3 authors",
         "Dec 2026"
@@ -143,23 +131,32 @@
     },
     {
       "votes": 1,
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "arxiv": "2612.24482",
-      "desc": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features.",
-      "tag": "CV",
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "arxiv": "2612.26372",
+      "desc": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model.",
+      "tag": "Training",
       "extras": [
-        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "arxiv": "2612.27229",
+      "desc": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to.",
+      "extras": [
+        "6 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-      "arxiv": "2612.25016",
-      "desc": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video.",
-      "tag": "CV",
+      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "arxiv": "2612.26861",
+      "desc": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search.",
+      "tag": "Agents",
       "extras": [
-        "7 authors",
+        "3 authors",
         "Dec 2026"
       ]
     }
