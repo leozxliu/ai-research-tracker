@@ -1,162 +1,163 @@
 {
-  "snapshot": "December 17, 2026",
+  "snapshot": "December 18, 2026",
   "papers": [
     {
-      "votes": 53,
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "arxiv": "2612.25958",
-      "desc": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution.",
-      "tag": "CV",
-      "extras": [
-        "43 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 27,
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "arxiv": "2611.09218",
-      "desc": "Automated harness optimization improves agents by learning from trajectories and task feedback.",
-      "tag": "Agents",
-      "extras": [
-        "13 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 13,
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "arxiv": "2612.25636",
-      "desc": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it.",
-      "tag": "Agents",
-      "extras": [
-        "26 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 13,
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "arxiv": "2612.26249",
-      "desc": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion).",
-      "tag": "Multimodal",
-      "extras": [
-        "10 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 12,
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "arxiv": "2612.27220",
-      "desc": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments.",
+      "votes": 315,
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "arxiv": "2612.23279",
+      "desc": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
       "tag": "Audio",
       "extras": [
-        "2 authors",
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 43,
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "arxiv": "2612.28817",
+      "desc": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control.",
+      "tag": "3D",
+      "extras": [
+        "21 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 6,
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "arxiv": "2612.19034",
-      "desc": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery.",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "arxiv": "2612.28044",
+      "desc": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
       "tag": "Agents",
       "extras": [
-        "5 authors",
+        "11 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
-      "arxiv": "2612.26213",
-      "desc": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds.",
-      "tag": "Agents",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Implicit Neural Tokenizers",
-      "arxiv": "2612.26601",
-      "desc": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers.",
-      "tag": "RL",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "arxiv": "2612.27224",
-      "desc": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects.",
+      "votes": 4,
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "arxiv": "2612.29445",
+      "desc": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
       "tag": "CV",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
-      "arxiv": "2612.09835",
-      "desc": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions.",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
-      "arxiv": "2612.07094",
-      "desc": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models.",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Fast Weight External Memory",
-      "arxiv": "2612.27029",
-      "desc": "Language models memorize vast amounts of world knowledge in their parameters during training.",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "arxiv": "2612.26372",
-      "desc": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model.",
-      "tag": "Training",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "arxiv": "2612.27229",
-      "desc": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to.",
       "extras": [
         "6 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 0,
-      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-      "arxiv": "2612.26861",
-      "desc": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search.",
+      "votes": 3,
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "arxiv": "2612.25628",
+      "desc": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.",
       "tag": "Agents",
       "extras": [
-        "3 authors",
+        "103 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "arxiv": "2612.28528",
+      "desc": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space.",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Joint Discrete Diffusion",
+      "arxiv": "2612.29437",
+      "desc": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
+      "tag": "Diffusion",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "arxiv": "2612.29367",
+      "desc": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "arxiv": "2612.28814",
+      "desc": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests.",
+      "tag": "Benchmark",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "arxiv": "2612.28870",
+      "desc": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB.",
+      "tag": "3D",
+      "extras": [
+        "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "arxiv": "2612.27545",
+      "desc": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "arxiv": "2612.29327",
+      "desc": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.",
+      "tag": "Benchmark",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "arxiv": "2612.28106",
+      "desc": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
+      "tag": "Benchmark",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "arxiv": "2612.29449",
+      "desc": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction.",
+      "tag": "Diffusion",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+      "arxiv": "2612.23820",
+      "desc": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime.",
+      "extras": [
+        "4 authors",
         "Dec 2026"
       ]
     }
