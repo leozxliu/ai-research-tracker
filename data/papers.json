@@ -1,19 +1,8 @@
 {
-  "snapshot": "December 18, 2026",
+  "snapshot": "December 19, 2026",
   "papers": [
     {
-      "votes": 315,
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "arxiv": "2612.23279",
-      "desc": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed.",
-      "tag": "Audio",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 43,
+      "votes": 80,
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "arxiv": "2612.28817",
       "desc": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control.",
@@ -24,29 +13,7 @@
       ]
     },
     {
-      "votes": 6,
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "arxiv": "2612.28044",
-      "desc": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse.",
-      "tag": "Agents",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "arxiv": "2612.29445",
-      "desc": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
-      "tag": "CV",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
+      "votes": 51,
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "arxiv": "2612.25628",
       "desc": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.",
@@ -57,7 +24,40 @@
       ]
     },
     {
-      "votes": 3,
+      "votes": 11,
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "arxiv": "2612.28290",
+      "desc": "Search lets agents investigate questions beyond their training data by combining evidence across pages.",
+      "tag": "Agents",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 10,
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "arxiv": "2612.29445",
+      "desc": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
+      "tag": "CV",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 8,
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "arxiv": "2612.29393",
+      "desc": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
+      "tag": "Benchmark",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
       "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
       "arxiv": "2612.28528",
       "desc": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space.",
@@ -67,7 +67,18 @@
       ]
     },
     {
-      "votes": 3,
+      "votes": 4,
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "arxiv": "2612.28814",
+      "desc": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests.",
+      "tag": "Benchmark",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
       "title": "Joint Discrete Diffusion",
       "arxiv": "2612.29437",
       "desc": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
@@ -78,7 +89,18 @@
       ]
     },
     {
-      "votes": 2,
+      "votes": 3,
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "arxiv": "2612.22924",
+      "desc": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes.",
+      "tag": "3D",
+      "extras": [
+        "10 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
       "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
       "arxiv": "2612.29367",
       "desc": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
@@ -88,13 +110,22 @@
       ]
     },
     {
-      "votes": 2,
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-      "arxiv": "2612.28814",
-      "desc": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests.",
+      "votes": 3,
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "arxiv": "2612.28106",
+      "desc": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
       "tag": "Benchmark",
       "extras": [
-        "6 authors",
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "arxiv": "2612.27545",
+      "desc": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).",
+      "extras": [
         "Dec 2026"
       ]
     },
@@ -110,54 +141,24 @@
       ]
     },
     {
-      "votes": 2,
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "arxiv": "2612.27545",
-      "desc": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-      "arxiv": "2612.29327",
-      "desc": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements.",
-      "tag": "Benchmark",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 1,
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "arxiv": "2612.28106",
-      "desc": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
-      "tag": "Benchmark",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "arxiv": "2612.27739",
+      "desc": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org.",
+      "tag": "Agents",
       "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "arxiv": "2612.29449",
-      "desc": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction.",
-      "tag": "Diffusion",
-      "extras": [
-        "5 authors",
+        "3 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-      "arxiv": "2612.23820",
-      "desc": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime.",
+      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+      "arxiv": "2612.23707",
+      "desc": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies.",
+      "tag": "Agents",
       "extras": [
-        "4 authors",
+        "6 authors",
         "Dec 2026"
       ]
     }
