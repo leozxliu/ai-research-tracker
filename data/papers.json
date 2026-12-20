@@ -1,8 +1,8 @@
 {
-  "snapshot": "December 19, 2026",
+  "snapshot": "December 20, 2026",
   "papers": [
     {
-      "votes": 80,
+      "votes": 87,
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "arxiv": "2612.28817",
       "desc": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control.",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "votes": 51,
+      "votes": 52,
       "title": "FEAL: The First Exam for Agentic Laboratories",
       "arxiv": "2612.25628",
       "desc": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "votes": 11,
+      "votes": 12,
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "arxiv": "2612.28290",
       "desc": "Search lets agents investigate questions beyond their training data by combining evidence across pages.",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "votes": 10,
+      "votes": 11,
       "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
       "arxiv": "2612.29445",
       "desc": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics.",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "votes": 8,
+      "votes": 10,
       "title": "Benchmarking Embodied Fluid Intelligence",
       "arxiv": "2612.29393",
       "desc": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments.",
@@ -57,12 +57,44 @@
       ]
     },
     {
-      "votes": 6,
+      "votes": 7,
       "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
       "arxiv": "2612.28528",
       "desc": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space.",
       "extras": [
         "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "arxiv": "2612.29367",
+      "desc": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Joint Discrete Diffusion",
+      "arxiv": "2612.29437",
+      "desc": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
+      "tag": "Diffusion",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "arxiv": "2612.28106",
+      "desc": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
+      "tag": "Benchmark",
+      "extras": [
+        "5 authors",
         "Dec 2026"
       ]
     },
@@ -78,17 +110,6 @@
       ]
     },
     {
-      "votes": 4,
-      "title": "Joint Discrete Diffusion",
-      "arxiv": "2612.29437",
-      "desc": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step.",
-      "tag": "Diffusion",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 3,
       "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
       "arxiv": "2612.22924",
@@ -96,27 +117,6 @@
       "tag": "3D",
       "extras": [
         "10 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
-      "arxiv": "2612.29367",
-      "desc": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation.",
-      "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "arxiv": "2612.28106",
-      "desc": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations.",
-      "tag": "Benchmark",
-      "extras": [
-        "5 authors",
         "Dec 2026"
       ]
     },
@@ -142,23 +142,23 @@
     },
     {
       "votes": 1,
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "arxiv": "2612.27739",
-      "desc": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org.",
-      "tag": "Agents",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
       "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
       "arxiv": "2612.23707",
       "desc": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies.",
       "tag": "Agents",
       "extras": [
         "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "arxiv": "2612.27739",
+      "desc": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org.",
+      "tag": "Agents",
+      "extras": [
+        "3 authors",
         "Dec 2026"
       ]
     }
