@@ -1,63 +1,87 @@
 {
-  "snapshot": "December 21, 2026",
+  "snapshot": "December 22, 2026",
   "papers": [
     {
-      "votes": 52,
-      "title": "Can Video Generation Models Really Learn to Reason?",
-      "arxiv": "2612.19990",
-      "desc": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning.",
-      "tag": "CV",
-      "extras": [
-        "19 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 9,
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "arxiv": "2612.30946",
-      "desc": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations.",
+      "votes": 37,
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "arxiv": "2612.33656",
+      "desc": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance.",
+      "tag": "Retrieval",
       "extras": [
         "3 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 8,
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "arxiv": "2612.25872",
-      "desc": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training.",
+      "votes": 29,
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "arxiv": "2612.31362",
+      "desc": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI).",
       "tag": "Agents",
+      "extras": [
+        "39 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 21,
+      "title": "Intellect-4",
+      "arxiv": "2612.35428",
+      "desc": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure.",
+      "tag": "Agents",
+      "extras": [
+        "37 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "arxiv": "2612.35160",
+      "desc": "In academic writing, researchers use large language models to draft new passages and revise existing prose.",
+      "tag": "Benchmark",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "arxiv": "2612.35038",
+      "desc": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
+      "tag": "Agents",
+      "extras": [
+        "13 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "arxiv": "2612.29217",
+      "desc": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter.",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "arxiv": "2612.30011",
+      "desc": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis.",
+      "tag": "3D",
       "extras": [
         "6 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
-      "arxiv": "2612.08468",
-      "desc": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities.",
-      "tag": "VLM",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-      "arxiv": "2612.30467",
-      "desc": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items.",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "Cloning Atari Worlds: Learning Games in the Weights",
-      "arxiv": "2612.13841",
-      "desc": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning.",
+      "votes": 2,
+      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+      "arxiv": "2612.31817",
+      "desc": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment.",
       "tag": "Agents",
       "extras": [
         "4 authors",
@@ -65,31 +89,10 @@
       ]
     },
     {
-      "votes": 3,
-      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-      "arxiv": "2612.30317",
-      "desc": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise.",
-      "tag": "Training",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 2,
-      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-      "arxiv": "2612.29781",
-      "desc": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns.",
-      "tag": "Agents",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "arxiv": "2612.31328",
-      "desc": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck.",
+      "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
+      "arxiv": "2612.32383",
+      "desc": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades.",
       "tag": "Agents",
       "extras": [
         "5 authors",
@@ -98,65 +101,64 @@
     },
     {
       "votes": 1,
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "arxiv": "2612.29654",
-      "desc": "Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal 5-product bilinear stage), Res_{3,2} in 6, Res_{4,3} in 15, the symmetric 4 times 4 determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns (3.73times down from 817).",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-      "arxiv": "2612.31221",
-      "desc": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio.",
-      "tag": "Multimodal",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-      "arxiv": "2612.22925",
-      "desc": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO).",
+      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
+      "arxiv": "2612.31846",
+      "desc": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained.",
       "tag": "3D",
       "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "arxiv": "2612.35519",
+      "desc": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters.",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "arxiv": "2612.31683",
+      "desc": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "ITDRBench: An Agent in a China Shop",
+      "arxiv": "2612.18871",
+      "desc": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running.",
+      "tag": "Agents",
+      "extras": [
         "4 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-      "arxiv": "2612.29448",
-      "desc": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck.",
-      "tag": "CV",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-      "arxiv": "2612.04365",
-      "desc": "Synthetic instruction-tuning data is usually written by another language model.",
-      "tag": "RL",
+      "votes": 0,
+      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
+      "arxiv": "2612.24815",
+      "desc": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times.",
+      "tag": "Diffusion",
       "extras": [
         "5 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-      "arxiv": "2612.30465",
-      "desc": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling.",
-      "tag": "CV",
+      "votes": 0,
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "arxiv": "2612.33998",
+      "desc": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems.",
+      "tag": "Agents",
       "extras": [
-        "7 authors",
+        "32 authors",
         "Dec 2026"
       ]
     }
