@@ -1,76 +1,53 @@
 {
-  "snapshot": "December 22, 2026",
+  "snapshot": "December 23, 2026",
   "papers": [
     {
-      "votes": 37,
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "arxiv": "2612.33656",
-      "desc": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance.",
-      "tag": "Retrieval",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 29,
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "arxiv": "2612.31362",
-      "desc": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI).",
+      "votes": 16,
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "arxiv": "2612.37522",
+      "desc": "We focus on whole-body coordination, a central problem in mobile manipulation.",
       "tag": "Agents",
       "extras": [
-        "39 authors",
+        "16 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 21,
-      "title": "Intellect-4",
-      "arxiv": "2612.35428",
-      "desc": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure.",
+      "votes": 9,
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "arxiv": "2612.37516",
+      "desc": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error.",
       "tag": "Agents",
       "extras": [
-        "37 authors",
+        "11 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
-      "arxiv": "2612.35160",
-      "desc": "In academic writing, researchers use large language models to draft new passages and revise existing prose.",
-      "tag": "Benchmark",
+      "votes": 5,
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "arxiv": "2612.36623",
+      "desc": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer.",
       "extras": [
-        "8 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 6,
-      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
-      "arxiv": "2612.35038",
-      "desc": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation.",
-      "tag": "Agents",
+      "votes": 5,
+      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+      "arxiv": "2612.37715",
+      "desc": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory.",
+      "tag": "CV",
       "extras": [
-        "13 authors",
+        "4 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 4,
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "arxiv": "2612.29217",
-      "desc": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter.",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
-      "arxiv": "2612.30011",
-      "desc": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis.",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "arxiv": "2612.37697",
+      "desc": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts.",
       "tag": "3D",
       "extras": [
         "6 authors",
@@ -78,87 +55,104 @@
       ]
     },
     {
-      "votes": 2,
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "arxiv": "2612.31817",
-      "desc": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment.",
+      "votes": 3,
+      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+      "arxiv": "2612.23584",
+      "desc": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "arxiv": "2612.37736",
+      "desc": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations.",
       "tag": "Agents",
       "extras": [
-        "4 authors",
+        "3 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 2,
-      "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework",
-      "arxiv": "2612.32383",
-      "desc": "End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades.",
-      "tag": "Agents",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "arxiv": "2612.29375",
+      "desc": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies.",
+      "tag": "VLM",
       "extras": [
-        "5 authors",
+        "6 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "arxiv": "2612.31846",
-      "desc": "Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained.",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "arxiv": "2612.35528",
+      "desc": "Recent developments in video world modeling allow for interactive exploration of generated environments.",
       "tag": "3D",
       "extras": [
-        "8 authors",
+        "7 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "arxiv": "2612.35519",
-      "desc": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters.",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "arxiv": "2612.31683",
-      "desc": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements.",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "ITDRBench: An Agent in a China Shop",
-      "arxiv": "2612.18871",
-      "desc": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running.",
+      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+      "arxiv": "2612.18237",
+      "desc": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment.",
       "tag": "Agents",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "arxiv": "2612.25545",
+      "desc": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter.",
+      "tag": "3D",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+      "arxiv": "2612.36984",
+      "desc": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+      "arxiv": "2612.34680",
+      "desc": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text.",
+      "tag": "Diffusion",
       "extras": [
         "4 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 0,
-      "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
-      "arxiv": "2612.24815",
-      "desc": "Looped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times.",
-      "tag": "Diffusion",
+      "votes": 1,
+      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+      "arxiv": "2612.30107",
+      "desc": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking.",
       "extras": [
-        "5 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-      "arxiv": "2612.33998",
-      "desc": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems.",
-      "tag": "Agents",
+      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+      "arxiv": "2612.32866",
+      "desc": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.",
       "extras": [
-        "32 authors",
         "Dec 2026"
       ]
     }
