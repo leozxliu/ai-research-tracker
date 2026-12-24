@@ -1,118 +1,64 @@
 {
-  "snapshot": "December 23, 2026",
+  "snapshot": "December 24, 2026",
   "papers": [
     {
-      "votes": 16,
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "arxiv": "2612.37522",
-      "desc": "We focus on whole-body coordination, a central problem in mobile manipulation.",
+      "votes": 188,
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "arxiv": "2612.39766",
+      "desc": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts.",
       "tag": "Agents",
       "extras": [
-        "16 authors",
+        "55 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 9,
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "arxiv": "2612.37516",
-      "desc": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error.",
-      "tag": "Agents",
+      "votes": 61,
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "arxiv": "2612.32044",
+      "desc": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting.",
+      "tag": "Multimodal",
       "extras": [
-        "11 authors",
+        "7 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 5,
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "arxiv": "2612.36623",
-      "desc": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer.",
+      "votes": 35,
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "arxiv": "2612.34004",
+      "desc": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization.",
+      "tag": "Benchmark",
       "extras": [
+        "12 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 5,
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-      "arxiv": "2612.37715",
-      "desc": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory.",
-      "tag": "CV",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "arxiv": "2612.37697",
-      "desc": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts.",
-      "tag": "3D",
+      "votes": 15,
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "arxiv": "2612.38888",
+      "desc": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories.",
       "extras": [
         "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-      "arxiv": "2612.23584",
-      "desc": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized.",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-      "arxiv": "2612.37736",
-      "desc": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations.",
-      "tag": "Agents",
-      "extras": [
-        "3 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 2,
-      "title": "WAMology: What Matters in World Action Modeling",
-      "arxiv": "2612.29375",
-      "desc": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies.",
-      "tag": "VLM",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "arxiv": "2612.35528",
-      "desc": "Recent developments in video world modeling allow for interactive exploration of generated environments.",
-      "tag": "3D",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-      "arxiv": "2612.18237",
-      "desc": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment.",
+      "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+      "arxiv": "2612.28568",
+      "desc": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer.",
       "tag": "Agents",
       "extras": [
-        "7 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-      "arxiv": "2612.25545",
-      "desc": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter.",
-      "tag": "3D",
+      "title": "Neural Cellular Automata for Combinatorial Optimization",
+      "arxiv": "2612.37874",
+      "desc": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods.",
       "extras": [
         "2 authors",
         "Dec 2026"
@@ -120,38 +66,91 @@
     },
     {
       "votes": 1,
-      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
-      "arxiv": "2612.36984",
-      "desc": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections.",
+      "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+      "arxiv": "2612.35372",
+      "desc": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline.",
+      "tag": "Audio",
+      "extras": [
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "arxiv": "2612.23287",
+      "desc": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model.",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "arxiv": "2612.33904",
+      "desc": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation.",
+      "tag": "CV",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "arxiv": "2612.39690",
+      "desc": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again.",
+      "tag": "Agents",
       "extras": [
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
-      "arxiv": "2612.34680",
-      "desc": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text.",
-      "tag": "Diffusion",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
-      "arxiv": "2612.30107",
-      "desc": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking.",
+      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+      "arxiv": "2612.39322",
+      "desc": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested.",
       "extras": [
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
-      "arxiv": "2612.32866",
-      "desc": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p.",
+      "title": "Polyphase Looped Language Models",
+      "arxiv": "2612.39608",
+      "desc": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it.",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "arxiv": "2612.36801",
+      "desc": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains.",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "arxiv": "2612.37769",
+      "desc": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are.",
+      "tag": "Agents",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "arxiv": "2612.39004",
+      "desc": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation.",
       "extras": [
         "Dec 2026"
       ]
