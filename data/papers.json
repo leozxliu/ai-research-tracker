@@ -1,8 +1,8 @@
 {
-  "snapshot": "December 25, 2026",
+  "snapshot": "December 26, 2026",
   "papers": [
     {
-      "votes": 26,
+      "votes": 177,
       "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
       "arxiv": "2612.41450",
       "desc": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "votes": 11,
+      "votes": 12,
       "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
       "arxiv": "2612.39025",
       "desc": "Your electricity meter may know when you leave home.",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "votes": 7,
+      "votes": 9,
       "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
       "arxiv": "2612.31909",
       "desc": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals.",
@@ -44,16 +44,6 @@
     },
     {
       "votes": 7,
-      "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
-      "arxiv": "2612.37326",
-      "desc": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone.",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
       "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
       "arxiv": "2612.40749",
       "desc": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback.",
@@ -64,13 +54,22 @@
       ]
     },
     {
-      "votes": 5,
+      "votes": 6,
       "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
       "arxiv": "2612.37946",
       "desc": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages.",
       "tag": "Agents",
       "extras": [
         "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Language Models as Observers of Their Own Bias",
+      "arxiv": "2612.34280",
+      "desc": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
+      "extras": [
         "Dec 2026"
       ]
     },
@@ -84,11 +83,32 @@
       ]
     },
     {
-      "votes": 2,
-      "title": "Language Models as Observers of Their Own Bias",
-      "arxiv": "2612.34280",
-      "desc": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies.",
+      "votes": 3,
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "arxiv": "2612.40954",
+      "desc": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
       "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "arxiv": "2612.34295",
+      "desc": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "arxiv": "2612.41084",
+      "desc": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency.",
+      "tag": "Diffusion",
+      "extras": [
+        "7 authors",
         "Dec 2026"
       ]
     },
@@ -100,16 +120,6 @@
       "tag": "Agents",
       "extras": [
         "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-      "arxiv": "2612.40954",
-      "desc": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
-      "extras": [
-        "6 authors",
         "Dec 2026"
       ]
     },
@@ -126,32 +136,22 @@
     },
     {
       "votes": 1,
-      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-      "arxiv": "2612.34295",
-      "desc": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices.",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "arxiv": "2612.41084",
-      "desc": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency.",
-      "tag": "Diffusion",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
       "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
       "arxiv": "2612.37025",
       "desc": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression.",
       "tag": "3D",
       "extras": [
         "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "arxiv": "2612.41052",
+      "desc": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes.",
+      "tag": "Diffusion",
+      "extras": [
         "Dec 2026"
       ]
     }
