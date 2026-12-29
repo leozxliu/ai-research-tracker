@@ -1,166 +1,162 @@
 {
-  "snapshot": "December 28, 2026",
+  "snapshot": "December 29, 2026",
   "papers": [
     {
-      "votes": 30,
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "arxiv": "2612.37610",
-      "desc": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment.",
-      "tag": "Agents",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 14,
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "arxiv": "2612.41334",
-      "desc": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.",
-      "tag": "Agents",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "arxiv": "2612.45136",
+      "desc": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them.",
+      "tag": "Multimodal",
       "extras": [
-        "13 authors",
+        "9 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 13,
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "arxiv": "2612.27098",
-      "desc": "Bridging modalities matters.",
-      "tag": "Audio",
-      "extras": [
-        "22 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 11,
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "arxiv": "2612.37545",
-      "desc": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science.",
-      "tag": "Diffusion",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 6,
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-      "arxiv": "2612.37753",
-      "desc": "Video models can now render shots that hold up in an advertisement or a short film.",
-      "tag": "Agents",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "arxiv": "2612.27322",
-      "desc": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque.",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-      "arxiv": "2612.32646",
-      "desc": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten.",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "arxiv": "2612.44332",
+      "desc": "Cross-architecture kernel migration requires both functional correctness and high performance.",
       "tag": "Benchmark",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-      "arxiv": "2612.40707",
-      "desc": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand.",
-      "tag": "Agents",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Motion World Models for Robot Control",
-      "arxiv": "2612.41448",
-      "desc": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning.",
-      "tag": "Diffusion",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
-      "arxiv": "2612.40750",
-      "desc": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos.",
-      "tag": "CV",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-      "arxiv": "2612.40423",
-      "desc": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing.",
-      "tag": "Agents",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-      "arxiv": "2612.40471",
-      "desc": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone.",
-      "tag": "CV",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "arxiv": "2612.40160",
-      "desc": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS).",
       "extras": [
         "3 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 0,
-      "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-      "arxiv": "2612.38166",
-      "desc": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts.",
-      "tag": "Audio",
+      "votes": 11,
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "arxiv": "2612.31986",
+      "desc": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content.",
+      "tag": "Multimodal",
       "extras": [
-        "14 authors",
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 6,
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "arxiv": "2612.44265",
+      "desc": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects.",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+      "arxiv": "2612.41896",
+      "desc": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position.",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "OMNIVIA Technical Report",
+      "arxiv": "2612.45296",
+      "desc": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue.",
+      "tag": "RL",
+      "extras": [
+        "20 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 3,
+      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "arxiv": "2612.44020",
+      "desc": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings.",
+      "tag": "Agents",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+      "arxiv": "2612.45090",
+      "desc": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates.",
+      "tag": "Agents",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "arxiv": "2612.21216",
+      "desc": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance.",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Social Robots and Loneliness: A Meta-Analysis",
+      "arxiv": "2612.31372",
+      "desc": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them.",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "arxiv": "2612.42984",
+      "desc": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning.",
+      "tag": "Training",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "arxiv": "2612.37636",
+      "desc": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion.",
+      "tag": "Agents",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "arxiv": "2612.44518",
+      "desc": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act.",
+      "tag": "RL",
+      "extras": [
+        "15 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-      "arxiv": "2612.40950",
-      "desc": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world.",
-      "tag": "RL",
+      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "arxiv": "2612.42892",
+      "desc": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video.",
+      "tag": "Diffusion",
       "extras": [
-        "2 authors",
+        "5 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Contextual Person Search with Extended Identity",
+      "arxiv": "2612.44197",
+      "desc": "Person search localizes and identifies a query person in uncropped frames.",
+      "extras": [
+        "5 authors",
         "Dec 2026"
       ]
     }
