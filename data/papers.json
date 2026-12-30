@@ -1,117 +1,130 @@
 {
-  "snapshot": "December 29, 2026",
+  "snapshot": "December 30, 2026",
   "papers": [
     {
-      "votes": 14,
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "arxiv": "2612.45136",
-      "desc": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them.",
-      "tag": "Multimodal",
+      "votes": 32,
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "arxiv": "2612.43893",
+      "desc": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services.",
+      "tag": "Agents",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 10,
+      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+      "arxiv": "2612.41409",
+      "desc": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync.",
+      "tag": "3D",
+      "extras": [
+        "7 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 9,
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "arxiv": "2612.46239",
+      "desc": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse.",
+      "tag": "Agents",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 8,
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "arxiv": "2612.46632",
+      "desc": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations.",
+      "tag": "3D",
       "extras": [
         "9 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 13,
-      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-      "arxiv": "2612.44332",
-      "desc": "Cross-architecture kernel migration requires both functional correctness and high performance.",
-      "tag": "Benchmark",
+      "votes": 8,
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "arxiv": "2612.46990",
+      "desc": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents.",
+      "tag": "Agents",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 5,
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "arxiv": "2612.39754",
+      "desc": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people.",
+      "tag": "Agents",
       "extras": [
         "3 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 11,
-      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-      "arxiv": "2612.31986",
-      "desc": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content.",
-      "tag": "Multimodal",
+      "votes": 4,
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "arxiv": "2612.46915",
+      "desc": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once.",
+      "tag": "Retrieval",
       "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 6,
-      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "arxiv": "2612.44265",
-      "desc": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects.",
-      "extras": [
-        "6 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-      "arxiv": "2612.41896",
-      "desc": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position.",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "OMNIVIA Technical Report",
-      "arxiv": "2612.45296",
-      "desc": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue.",
-      "tag": "RL",
-      "extras": [
-        "20 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 3,
-      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
-      "arxiv": "2612.44020",
-      "desc": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings.",
-      "tag": "Agents",
-      "extras": [
-        "2 authors",
+        "3 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 2,
-      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
-      "arxiv": "2612.45090",
-      "desc": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates.",
-      "tag": "Agents",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-      "arxiv": "2612.21216",
-      "desc": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance.",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "arxiv": "2612.45578",
+      "desc": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place.",
+      "tag": "VLM",
       "extras": [
         "3 authors",
         "Dec 2026"
       ]
     },
     {
-      "votes": 1,
-      "title": "Social Robots and Loneliness: A Meta-Analysis",
-      "arxiv": "2612.31372",
-      "desc": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them.",
+      "votes": 2,
+      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+      "arxiv": "2612.42257",
+      "desc": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects.",
+      "tag": "CV",
       "extras": [
-        "2 authors",
+        "5 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 1,
-      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-      "arxiv": "2612.42984",
-      "desc": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning.",
-      "tag": "Training",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "arxiv": "2612.45362",
+      "desc": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths.",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "arxiv": "2612.43639",
+      "desc": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment.",
+      "tag": "VLM",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "arxiv": "2612.43785",
+      "desc": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge.",
       "extras": [
         "4 authors",
         "Dec 2026"
@@ -119,44 +132,33 @@
     },
     {
       "votes": 1,
-      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-      "arxiv": "2612.37636",
-      "desc": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion.",
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "arxiv": "2612.47064",
+      "desc": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL).",
       "tag": "Agents",
       "extras": [
-        "11 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-      "arxiv": "2612.44518",
-      "desc": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act.",
-      "tag": "RL",
-      "extras": [
-        "15 authors",
+        "2 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-      "arxiv": "2612.42892",
-      "desc": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video.",
-      "tag": "Diffusion",
+      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+      "arxiv": "2606.31093",
+      "desc": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs.",
+      "tag": "Multimodal",
       "extras": [
-        "5 authors",
+        "8 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 0,
-      "title": "Contextual Person Search with Extended Identity",
-      "arxiv": "2612.44197",
-      "desc": "Person search localizes and identifies a query person in uncropped frames.",
+      "title": "Density of positive metric entropy in convex billiards",
+      "arxiv": "2612.45986",
+      "desc": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure.",
       "extras": [
-        "5 authors",
+        "3 authors",
         "Dec 2026"
       ]
     }
