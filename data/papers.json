@@ -1,151 +1,22 @@
 {
-  "snapshot": "December 30, 2026",
+  "snapshot": "December 31, 2026",
   "papers": [
     {
-      "votes": 32,
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "arxiv": "2612.43893",
-      "desc": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services.",
-      "tag": "Agents",
-      "extras": [
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 10,
-      "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-      "arxiv": "2612.41409",
-      "desc": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync.",
-      "tag": "3D",
-      "extras": [
-        "7 authors",
-        "Dec 2026"
-      ]
-    },
-    {
       "votes": 9,
-      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-      "arxiv": "2612.46239",
-      "desc": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse.",
-      "tag": "Agents",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "arxiv": "2612.46057",
+      "desc": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships.",
+      "tag": "Multimodal",
       "extras": [
-        "4 authors",
+        "10 authors",
         "Dec 2026"
       ]
     },
     {
       "votes": 8,
-      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-      "arxiv": "2612.46632",
-      "desc": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations.",
-      "tag": "3D",
-      "extras": [
-        "9 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 8,
-      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-      "arxiv": "2612.46990",
-      "desc": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents.",
-      "tag": "Agents",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 5,
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "arxiv": "2612.39754",
-      "desc": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people.",
-      "tag": "Agents",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 4,
-      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-      "arxiv": "2612.46915",
-      "desc": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once.",
-      "tag": "Retrieval",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-      "arxiv": "2612.45578",
-      "desc": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place.",
-      "tag": "VLM",
-      "extras": [
-        "3 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 2,
-      "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
-      "arxiv": "2612.42257",
-      "desc": "Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects.",
-      "tag": "CV",
-      "extras": [
-        "5 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
-      "arxiv": "2612.45362",
-      "desc": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths.",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
-      "arxiv": "2612.43639",
-      "desc": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment.",
-      "tag": "VLM",
-      "extras": [
-        "8 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
-      "arxiv": "2612.43785",
-      "desc": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge.",
-      "extras": [
-        "4 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 1,
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "arxiv": "2612.47064",
-      "desc": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL).",
-      "tag": "Agents",
-      "extras": [
-        "2 authors",
-        "Dec 2026"
-      ]
-    },
-    {
-      "votes": 0,
-      "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-      "arxiv": "2606.31093",
-      "desc": "Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs.",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "arxiv": "2612.39124",
+      "desc": "Training corpora drawn from the same sources can supply different supervision.",
       "tag": "Multimodal",
       "extras": [
         "8 authors",
@@ -153,12 +24,141 @@
       ]
     },
     {
-      "votes": 0,
-      "title": "Density of positive metric entropy in convex billiards",
-      "arxiv": "2612.45986",
-      "desc": "We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure.",
+      "votes": 6,
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "arxiv": "2612.47762",
+      "desc": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive.",
+      "tag": "Diffusion",
+      "extras": [
+        "10 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "arxiv": "2612.41457",
+      "desc": "Scene graphs were introduced to describe the objects in an image and the relations between them.",
+      "tag": "CV",
+      "extras": [
+        "6 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "arxiv": "2611.02440",
+      "desc": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents.",
+      "tag": "Agents",
+      "extras": [
+        "8 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 4,
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "arxiv": "2612.47699",
+      "desc": "A transcript records what was said but may not identify the speaker.",
+      "tag": "Multimodal",
+      "extras": [
+        "9 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "arxiv": "2612.46643",
+      "desc": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency.",
+      "tag": "Agents",
+      "extras": [
+        "11 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "arxiv": "2612.49053",
+      "desc": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details.",
+      "tag": "CV",
       "extras": [
         "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 2,
+      "title": "Weight-Space Programming as Compilation",
+      "arxiv": "2612.46094",
+      "desc": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code.",
+      "extras": [
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "arxiv": "2612.35352",
+      "desc": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words.",
+      "tag": "Agents",
+      "extras": [
+        "3 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 1,
+      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+      "arxiv": "2612.47778",
+      "desc": "Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality.",
+      "tag": "Diffusion",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "arxiv": "2612.47693",
+      "desc": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures.",
+      "extras": [
+        "2 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "arxiv": "2612.49042",
+      "desc": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified.",
+      "tag": "Agents",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "arxiv": "2612.29415",
+      "desc": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged.",
+      "tag": "Audio",
+      "extras": [
+        "4 authors",
+        "Dec 2026"
+      ]
+    },
+    {
+      "votes": 0,
+      "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+      "arxiv": "2612.44631",
+      "desc": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation.",
+      "extras": [
+        "2 authors",
         "Dec 2026"
       ]
     }
